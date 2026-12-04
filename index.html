@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="pt-BR" data-theme="botanico">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#a8bc80"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default"><meta name="apple-mobile-web-app-title" content="Despensa">
+<title>Despensa</title><link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="./apple-touch-icon.png"><link rel="stylesheet" href="./style.css">
+<script defer src="./icons.js"></script><script defer src="./app.js"></script>
+</head>
+<body>
+<header class="header"><div class="header-inner"><div class="brand"><div class="brand-icon" aria-hidden="true"><svg viewBox="0 0 48 48"><rect x="8" y="8" width="32" height="33" rx="4" fill="none" stroke="currentColor" stroke-width="2.6"/><path d="M8 23h32M24 9v14M20 16h-4m16 0h-4m-9 15v5m10-5v5" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"/></svg></div><div><div class="brand-name">DESPENSA</div><div class="brand-sub">Tudo à mão.</div></div></div><div class="header-actions"><button class="icon-btn" id="add" aria-label="Cadastrar alimento" title="Cadastrar alimento"><svg viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></button><button class="icon-btn" id="settings" aria-label="Configurações" title="Configurações"><svg viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/><circle cx="8" cy="7" r="2"/><circle cx="16" cy="12" r="2"/><circle cx="10" cy="17" r="2"/></svg></button></div></div></header>
+<main class="main"><div class="page-head"><div><h1 id="page-title">Despensa</h1><p id="page-sub"></p></div><div id="count" class="count" aria-live="polite"></div></div><div id="notice" class="notice" hidden></div><div id="food-grid" class="food-grid" aria-label="Alimentos"></div><div id="empty" class="empty" hidden></div><p id="hint" class="hint"></p></main>
+<nav class="nav" aria-label="Páginas"><div class="nav-inner"><button data-page="pantry" class="nav-btn active"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 12h18M12 3v9M8 7.5h1m6 0h1m-7 8v3m6-3v3"/></svg><span>Despensa</span></button><button data-page="missing" class="nav-btn"><svg viewBox="0 0 24 24"><path d="M4 8h16l-1 13H5L4 8Zm-1 0h18M9 8l3-5 3 5m-6 5 6 5m0-5-6 5"/></svg><span>Ausentes</span></button><button data-page="market" class="nav-btn"><span class="nav-symbol"><svg viewBox="0 0 24 24"><path d="M2 3h3l3 13h11l2-9H6"/><circle cx="9" cy="20" r="1.5"/><circle cx="18" cy="20" r="1.5"/></svg><span id="market-count" class="nav-count" hidden></span></span><span>Mercado</span></button></div></nav>
+<dialog id="dialog" aria-labelledby="dialog-title"><div class="sheet"><div class="sheet-handle"></div><div class="sheet-head"><div id="dialog-title" class="sheet-title"></div><button class="icon-btn close-btn" id="close-dialog" aria-label="Fechar"><svg viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div><div id="dialog-body"></div></div></dialog>
+<div id="toast" class="toast" role="status" hidden><span id="toast-text"></span><button id="undo" hidden>Desfazer</button></div>
+<noscript>Ative o JavaScript para utilizar o Despensa.</noscript>
+</body></html>
